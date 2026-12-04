@@ -1,22 +1,22 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 
 [[package]]
 name = "hugo"
-version = "0.165.0"
+version = "0.171.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d7/71/5cbc8c7866ed2fce8ef9786bb8617142ebde73238fb264c83892da56464e/hugo-0.165.0.tar.gz", hash = "sha256:3dc48753876e939e82b9b258924771f90f8edbe3e64f0eb61764b8e906acd637", size = 4678597, upload-time = "2026-08-13T00:25:56.958Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/f1/23edf1284ecfbe997e2a6337735d35f4c1240302b3de94d4f2f44e27338f/hugo-0.171.0.tar.gz", hash = "sha256:c60d29e6cac02b0a70d71cd542de8612425f910192ca2c334584a68818211cfd", size = 4763015, upload-time = "2026-11-30T23:42:43.588Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/c7/8b458350639be7837fd0199e2a42bea98820cee052f868f87aa142abbce7/hugo-0.165.0-py3-none-macosx_10_15_x86_64.whl", hash = "sha256:957007d09b66a2bc0b23af2c069b2b8b40b1eac3b089561fe7049a9ff04c2019", size = 30368652, upload-time = "2026-08-13T00:25:33.722Z" },
-    { url = "https://files.pythonhosted.org/packages/8b/5e/56cf05e869ea2500065b813a15c5b7b49806a57b5f918a5e73490163e7ee/hugo-0.165.0-py3-none-macosx_11_0_arm64.whl", hash = "sha256:d1117ae497a6e239669b95d653dcc5c2d32ca59d62efbc1514263ac20b882b55", size = 28417587, upload-time = "2026-08-13T00:25:36.667Z" },
-    { url = "https://files.pythonhosted.org/packages/cd/85/85c6b679d45b2891d642eef7ba9729c93e378e47a80f1695ae66b7907a15/hugo-0.165.0-py3-none-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5f77c48723e34cb83140c581e2428df34e2ec7b75eec0ce0a65bcdfce5c40360", size = 27624187, upload-time = "2026-08-13T00:25:39.198Z" },
-    { url = "https://files.pythonhosted.org/packages/1f/6e/8a6a8bbeda3ad6d0bdc508b68852b41b28698aa2e9b4c1d4b2f9afb3510f/hugo-0.165.0-py3-none-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:f789893f2ecd6f0601102e116e0757d115eb167916f9de0a93861094b53a87f9", size = 27487625, upload-time = "2026-08-13T00:25:41.906Z" },
-    { url = "https://files.pythonhosted.org/packages/c6/28/c707d2f90d1872809beabdb87cc4f4acc545c539783154b7e5a56a30497b/hugo-0.165.0-py3-none-manylinux_2_24_s390x.manylinux_2_28_s390x.whl", hash = "sha256:61f73f146e48064564082280d6440a80a192526c33333f5837dcaeec23fa4724", size = 29674247, upload-time = "2026-08-13T00:25:44.237Z" },
-    { url = "https://files.pythonhosted.org/packages/b1/d6/875aa2b9a62487d02a1f31247f8d11a3aa9bc7fbba75742c60e6ff45efe1/hugo-0.165.0-py3-none-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:98f341a74a93cbf14fc307f368228013492b21528357e4c113dd59785b05741d", size = 30291630, upload-time = "2026-08-13T00:25:46.878Z" },
-    { url = "https://files.pythonhosted.org/packages/db/da/615a6e2390806511c838e3033f60bec0a9097f207d1dadd44ab2e698fc17/hugo-0.165.0-py3-none-win32.whl", hash = "sha256:dcbc6a146e91123979568b42101b1dc3670908a2e483be71d8ab29803f8d703b", size = 29957360, upload-time = "2026-08-13T00:25:49.666Z" },
-    { url = "https://files.pythonhosted.org/packages/47/b5/d1d2f2c4f2a02bf49c64ccf030fa11ffc0c0566ee854d756f28fd9a1ccf1/hugo-0.165.0-py3-none-win_amd64.whl", hash = "sha256:9278efbb0d67defd6fa224cee4264ec69565a63419206df6a36acabc5f9e141a", size = 32006832, upload-time = "2026-08-13T00:25:52.332Z" },
-    { url = "https://files.pythonhosted.org/packages/79/e6/26986e8a47056b97fe5fbbb767cada3a816b423429486f1bd5844fa4c74e/hugo-0.165.0-py3-none-win_arm64.whl", hash = "sha256:635caab23c45425bf6abc512b09d8975b05181033eb45763c70b88bad5d99add", size = 28741350, upload-time = "2026-08-13T00:25:54.803Z" },
+    { url = "https://files.pythonhosted.org/packages/57/80/f8cd8cd90f907d43a07ef96605db94b776863d3cd32553f6b0a27bd66e7a/hugo-0.171.0-py3-none-macosx_13_0_arm64.whl", hash = "sha256:b03b9efa8db177f7bcd652ec2fc80bdd0069882dfc634cc5424d8565ff635c2e", size = 28739752, upload-time = "2026-11-30T23:42:16.567Z" },
+    { url = "https://files.pythonhosted.org/packages/e4/cc/0820014157c3dae8bf34beacac16615ea6393c0248109af144d685a128d6/hugo-0.171.0-py3-none-macosx_13_0_x86_64.whl", hash = "sha256:a35d8e1f153fdc5e49733f103b687f1410e59551021919632db503150e910b28", size = 30682167, upload-time = "2026-11-30T23:42:19.525Z" },
+    { url = "https://files.pythonhosted.org/packages/96/98/b0a6fddeef563f69465f518920667205f4949a6114ce709f2e00900f3087/hugo-0.171.0-py3-none-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:08a889f668fff344dd0c5e7f9dbefeb38f2f25880f11701eed57e7a03bc2a5f8", size = 29851486, upload-time = "2026-11-30T23:42:22.642Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/07/fee10eadfe2839dda51d476fb41bd45aca29dd66fe313a195d55c3a22284/hugo-0.171.0-py3-none-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:11543efc869b7382f5e1135cfe77396511b47b7def36dc910df43996c8cd6faa", size = 27215110, upload-time = "2026-11-30T23:42:25.694Z" },
+    { url = "https://files.pythonhosted.org/packages/ca/cb/0f91d2470e1160b918920e42e50a3ca81f95de4550897bde773329ffdf78/hugo-0.171.0-py3-none-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:80522bf0f4103f92b4501aa6474dd33863e3badd4d25634f6c715a0d546228e2", size = 26919037, upload-time = "2026-11-30T23:42:28.676Z" },
+    { url = "https://files.pythonhosted.org/packages/9e/9a/e1783e1faac9ad00bfbd843bdc92b8ab40f861f36481e565e34bf276bda4/hugo-0.171.0-py3-none-manylinux2014_s390x.manylinux_2_17_s390x.manylinux_2_28_s390x.whl", hash = "sha256:00f0ab56956ef83922aa538be78afbacc5ea4d894fed84e5dc95c77ca26ddea8", size = 29191032, upload-time = "2026-11-30T23:42:31.951Z" },
+    { url = "https://files.pythonhosted.org/packages/26/1a/8b7ebefd8a645ce09e22cbd337d250f945a12122f94b8122399f50e99c8e/hugo-0.171.0-py3-none-win32.whl", hash = "sha256:5aea76fc87e3d5fab6e95c18a030763df75fd539c92d0a4c19c6d1f1f4818aad", size = 29445462, upload-time = "2026-11-30T23:42:34.844Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/ec/11bcbb7d60b01e3889636cbbc4319d3e579bdd19f6c082a38083108090c7/hugo-0.171.0-py3-none-win_amd64.whl", hash = "sha256:ae00232332c23fcc7a8e84801ea2fd0c6b464a4ebe37f7d710fb30f9ecd64df1", size = 31271994, upload-time = "2026-11-30T23:42:37.988Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/2e/847d71e321dfae710b1192afc7ff7422ae8b82b9801158d2238a4003f64b/hugo-0.171.0-py3-none-win_arm64.whl", hash = "sha256:d2096e2ab49a1318f0f2b5cb16cda01ce25e3fe3f045a47b4f1ac2f4ba7d2ae4", size = 28330662, upload-time = "2026-11-30T23:42:40.998Z" },
 ]
 
 [[package]]
@@ -28,4 +28,4 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "hugo", specifier = "==0.165.0" }]
+requires-dist = [{ name = "hugo", specifier = "==0.171.0" }]
