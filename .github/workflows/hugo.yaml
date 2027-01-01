@@ -22,7 +22,7 @@ jobs:
     name: Build the site
     permissions:
       contents: read
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       # TODO: Not sure why baseURL is needed in the build step, check it.
       BASE_URL: "https://ulgenwanders.net/"
@@ -83,7 +83,7 @@ jobs:
   deploy:
     name: Deploy to Cloudflare Pages
     if: github.ref == 'refs/heads/main'  # Deploy only from the main branch
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     env:
       CF_PROJECT_NAME: ulgenwanders-net
       # renovate: datasource=npm depName=wrangler
